@@ -1,0 +1,7 @@
+aws_region  = "us-east-1"
+project_name = "cost-intelligence"
+
+common_tags = {
+  Environment = "personal-lab"
+  Owner       = "project-owner"
+}
