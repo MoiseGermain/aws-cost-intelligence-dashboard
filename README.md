@@ -23,6 +23,12 @@ The solution includes:
 
 ## Architecture
 
+The following diagram illustrates the AWS Cost Intelligence Dashboard
+architecture, including data ingestion, cataloging, querying,
+infrastructure automation, and visualization.
+
+![AWS Cost Intelligence Dashboard Architecture](docs/images/aws-cost-intelligence-architecture.png)
+
 ### Data flow
 
 1. Synthetic AWS Cost and Usage Report-style data is generated in Parquet format.
